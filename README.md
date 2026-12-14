@@ -46,7 +46,7 @@
 | :--- | :--- | :--- |
 | **[Match IA ('analisador-vagas-ia')](https://github.com/devmoura29/analisador-vagas-ia)** | Aplicação de IA que compara currículos e vagas gerando score de aderência, pontos fortes e lacunas técnicas com saídas estruturadas e tratamento de retentativas na API. | Python, Gemini API, Pydantic, Streamlit |
 | **[Automação de Relatórios Climáticos](https://github.com/devmoura29/Repository-name-automacao-relatorios-python)** | API para coleta e geração automatizada de relatórios climáticos. | Python, Flask, APIs REST |
-| **[Análise de Combustível - PR](https://github.com/devmoura29/analise-combustivel-paran%C3%A1)** | Análise exploratória de dados sobre preços e comportamento de combustíveis no Paraná. | Python, Análise de Dados |
+| **[Análise de Combustível - PR](https://github.com/devmoura29/analise-combustivel-parana)** | Análise exploratória de dados sobre preços e comportamento de combustíveis no Paraná. | Python, Análise de Dados |
 | **[Lógica de Programação em Python](https://github.com/devmoura29/logica-programacao-python)** | Exercícios e desafios práticos de algoritmos e resolução de problemas em Python. | Python |
 
 ---
